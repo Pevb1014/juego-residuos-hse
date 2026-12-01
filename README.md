@@ -1,6 +1,6 @@
 # EcoClasifica HSE - Juego Web de Clasificación de Residuos
 
-Videojuego web interactivo desarrollado con estética visual de videojuego casual (estilo *mobile casual game*) diseñado para la capacitación, concientización y evaluación en la segregación de residuos bajo el código de colores de la **Resolución 2184 de 2019** (Colombia) y la **Matriz Integral de Gestión HSE Corporativa**.
+01-SG-HSE-APP-01 · Videojuego web interactivo desarrollado con estética visual de videojuego casual (estilo *mobile casual game*) diseñado para la capacitación, concientización y evaluación en la segregación de residuos bajo el código de colores de la **Resolución 2184 de 2019** (Colombia) y la **Matriz Integral de Gestión HSE Corporativa**.
 
 ---
 
