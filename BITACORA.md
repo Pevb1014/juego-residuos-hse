@@ -86,3 +86,17 @@ El nombre del repositorio y la dirección de GitHub Pages son la base del enlace
 
 ### Impacto
 Probado en local (servidor `http.server` en 127.0.0.1): la pestaña muestra el título nuevo, la ventana de bienvenida y el modo Estándar arrancan normal y la consola no muestra errores. El juego publicado conserva el título anterior hasta que el cambio se suba a GitHub.
+
+## 2026-12-01 — Publicación del título con el código IN-02 (Claude)
+
+### Situación
+El cambio de título con el código `01-SG-HSE-APP-01` estaba en el commit `8ba3e92`, sin subir.
+
+### Decisión o hallazgo
+Con autorización del usuario se subió a `origin/main`. GitHub Pages terminó el despliegue del commit `8ba3e92` y la página publicada (<https://pevb1014.github.io/juego-residuos-hse/>) ya muestra el título nuevo.
+
+### Motivo
+Completar la aplicación de la §7 de IN-02 en el activo publicado.
+
+### Impacto
+La versión del activo en la tabla IN-02 pasa de 1 a 2, porque la versión sube con cada cambio publicado. El enlace y el código QR no cambian.

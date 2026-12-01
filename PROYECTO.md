@@ -112,7 +112,7 @@ La clasificación de cada residuo sigue la matriz cargada en `js/items-data.js`.
 
 | Código | Nombre | Descripción | Plataforma | Responsable | Fecha de implementación | Versión | Estado | Estado del código |
 |---|---|---|---|---|---|---|---|---|
-| 01-SG-HSE-APP-01 | 01-SG-HSE-APP-01 EcoClasifica HSE | Juego web para aprender y evaluar la separación de residuos según el código de colores y la matriz HSE | Web estática (HTML/CSS/JS) en GitHub Pages | Pendiente de definir | Pendiente de definir | 1 | En desarrollo | Aprobado |
+| 01-SG-HSE-APP-01 | 01-SG-HSE-APP-01 EcoClasifica HSE | Juego web para aprender y evaluar la separación de residuos según el código de colores y la matriz HSE | Web estática (HTML/CSS/JS) en GitHub Pages | Pendiente de definir | Pendiente de definir | 2 | En desarrollo | Aprobado |
 
 ## 12. Datos e integraciones
 - **Entradas:** ninguna; la matriz de residuos está dentro del código (`js/items-data.js`).
@@ -132,7 +132,6 @@ No hay pruebas automatizadas ni registro de pruebas con usuarios. Según los com
 ## 15. Pendientes
 - Definir el cargo del responsable funcional (metadatos y tabla IN-02).
 - Completar con el área: objetivo medible, contexto, AS-IS, problemas, alternativas y TO-BE (secciones 1 a 8).
-- Subir a GitHub el título con el código IN-02 (`index.html`) para que GitHub Pages lo publique; hasta entonces el juego publicado conserva el título anterior.
 - Descripción del repositorio en GitHub sin el código IN-02: por decisión del usuario (2026-12-01) solo se aplicó en el título y el `README.md`.
 - Decidir sobre el repositorio público frente al estándar (hospedaje alternativo o excepción aprobada).
 - Requisitos para salir de `Desarrollo` que faltan: borrador de `docs/manual-usuario.md`.
